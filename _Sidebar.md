@@ -1,7 +1,15 @@
-VueFlux
-FluxImage
-FluxWrapper
-FluxCube
-FluxGrid
-FluxVortex
-Transitions
+[Home](https://github.com/deulos/vue-flux/wiki)
+
+[Installation](https://github.com/deulos/vue-flux/wiki/Installation)
+
+Components:
+* [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux)
+* [FluxImage](https://github.com/deulos/vue-flux/wiki/FluxImage)
+* [FluxWrapper](https://github.com/deulos/vue-flux/wiki/FluxWrapper)
+* [FluxCube](https://github.com/deulos/vue-flux/wiki/FluxCube)
+* [FluxGrid](https://github.com/deulos/vue-flux/wiki/FluxGrid)
+* [FluxVortex](https://github.com/deulos/vue-flux/wiki/FluxVortex)
+
+Transitions:
+* [Current](https://github.com/deulos/vue-flux/wiki/Current-Transitions)
+* [Custom](https://github.com/deulos/vue-flux/wiki/Custom-Transitions)
