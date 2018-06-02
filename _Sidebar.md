@@ -1,6 +1,6 @@
 [Home](https://github.com/deulos/vue-flux/wiki)
 
-[Installation & Usage](https://github.com/deulos/vue-flux/wiki/Installation)
+[Installation & Usage](https://github.com/deulos/vue-flux/wiki/Installation-and-Usage)
 
 Components:
 * [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux)
