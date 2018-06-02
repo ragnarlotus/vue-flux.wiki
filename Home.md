@@ -1,6 +1,6 @@
 ## Overview
 
-This is an image slider developed with [Vuejs](https://vuejs.org/){:target="_blank"} 2 which comes with 16 cool transitions out of the box.
+This is an image slider developed with [Vuejs{:target="_blank"}](https://vuejs.org/) 2 which comes with 16 cool transitions out of the box.
 
 ## Demo
 
