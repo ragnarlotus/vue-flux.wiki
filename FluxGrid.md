@@ -25,5 +25,5 @@ Example:
 
 | Method | Parameters | Description |
 |--------|------------|-------------|
-| setCss | css | Object with the style to be applied directly |
+| setCss | css | Object with the style to be applied to grid container |
 | transform | func | Runs a transform function for each tile, receiving as parameter the cube and number |
