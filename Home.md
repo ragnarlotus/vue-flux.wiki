@@ -1,10 +1,10 @@
 ## Overview
 
-This is an image slider developed with [Vuejs{:target="_blank"}](https://vuejs.org/) 2 which comes with 16 cool transitions out of the box.
+This is an image slider developed with [Vuejs](https://vuejs.org/) 2 which comes with 16 cool transitions out of the box.
 
 ## Demo
 
-You can view a [demo here](https://deulos.github.io/vue-flux/){:target="_blank"}.
+You can view a [demo here](https://deulos.github.io/vue-flux/).
 
 ### Features
 | Feature | Description |
@@ -88,7 +88,7 @@ You can view the full documentation at the project's [Wiki](https://github.com/d
 
 ## Inspiration
 
-This slider was inspired by [Flux Slider](http://joelambert.co.uk/flux/){:target="_blank"}.
+This slider was inspired by [Flux Slider](http://joelambert.co.uk/flux/).
 
 ## Contributing
 
