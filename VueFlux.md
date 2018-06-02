@@ -6,14 +6,16 @@ This is the main component of the slider and will be the view that display the i
 
 The slider preloads all images to make transitions smooth, so depending on size and quantity of images can take a while to begin.
 
-The component can have the following attributes.
+The component is build as a container, having a mask that renders and display the images. The mask contains the transition component and two FluxImages that are used to be shown before and after transitions.
+
+The component has the following attributes.
 
 | Attribute | Type | Required | Description |
 |-----------|------|----------|-------------|
-| Options | Object | false | An object containing the slider options |
-| Transitions | Object | true | An object defined with the wanted transitions |
-| Path | String | false | Base path of the images |
-| Images | Array | false | An array with the images URL |
+| options | Object | false | An object containing the slider options |
+| transitions | Object | true | An object defined with the wanted transitions |
+| path | String | false | Base path of the images |
+| images | Array | false | An array with the images URL |
 
 Example:
 ``` html
@@ -47,25 +49,11 @@ This is an object that will own the transitions to be used between images. The o
 
 The transitions will be run in the order defined and then will begin again from the first.
 
-Slider will ignore any interaction while transition is running.
+The transitions have a direction being 'right' by default and using 'left' when last image reached so a different transitions can be run depending on direction.
 
-The slider transitions are the following:
-- transitionFade
-- transitionSwipe
-- transitionConcentric
-- transitionBars2d
-- transitionBars3d
-- transitionBlinds2d
-- transitionBlinds3d
-- transitionBlocks2d1
-- transitionBlocks2d2
-- transitionBlocks3d
-- transitionSlide2d
-- transitionSlide3d
-- transitionTurn3d
-- transitionCamera
-- transitionWarp
-- transitionZip
+Slider will ignore any interaction while a transition is running.
+
+Refer to [Transitions](https://github.com/deulos/vue-flux/wiki/Current-Transitions) to know more about included transitions.
 
 Example:
 ``` javascript
@@ -85,6 +73,35 @@ Is the base path of the images. For example if all the images are located in /im
 ## Images
 
 The array containing the image URLs to be displayed.
+
+## Properties
+
+This are the component properties that you can access programatically.
+
+| Name | Type | Description |
+|------|------|-------------|
+| config | Object | Set of slider options |
+| size | Object | Size in pixels having width and height |
+| transition | Object | Manages current and last transition |
+| imagesLoaded | Number | Number of images loaded |
+| preloadCompleted | Boolean | Indicates when all the images have been preloaded |
+| properties | Array | Array of objects that have the images properties |
+| mask | HTML | References the slider mask container where the images are displayed |
+| sizePx | Object | An object having width and height in pixels with the 'px' unit |
+| currentImage | FluxImage | Image component being displayed currently |
+| nextImage | FluxImage | Image component that will be displayed next |
+| nextTransition | String | Name of the next transition |
+| direction | String | By default is 'right' and is 'left' when last image reached |
+
+## References
+
+| Name | Element | Description |
+|------|---------|-------------|
+| container | div | Container of all the slider |
+| mask | div | Wrapper having the transition and control images |
+| transition | component | Transition component that runs to change image |
+| image1 | FluxImage | Image to be displayed before or after the transition |
+| image2 | FluxImage | Image to be displayed before or after the transition |
 
 ## Methods
 
