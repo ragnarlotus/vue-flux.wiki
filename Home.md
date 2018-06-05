@@ -96,6 +96,4 @@ Contributions, questions and comments are all welcome and encouraged.
 
 ## To do:
 * Add loading spinner
-* Add controls
-* Add pagination
 * Add index
