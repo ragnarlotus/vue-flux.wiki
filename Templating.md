@@ -8,6 +8,8 @@ To customize the appearance of the pagination you can do it like this:
 </vue-flux>
 ```
 
+This will change only the appearance, the link and title taken from caption is managed by the slider automatically
+
 ## Controls
 
 To customize the appearance of the controls you can do it like this:
