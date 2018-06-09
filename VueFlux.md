@@ -16,6 +16,7 @@ The component has the following attributes.
 | transitions | Object | true | An object defined with the wanted transitions |
 | path | String | false | Base path of the images |
 | images | Array | false | An array with the images URL |
+| captions | Array | false | An array with captions to be displayed on each image |
 
 Example:
 ``` html
@@ -23,6 +24,7 @@ Example:
    :options="fluxOptions"
    :images="fluxImages"
    :transitions="fluxTransitions"
+   :captions="fluxCaptions"
    ref="slider">
 </vue-flux>
 
@@ -37,9 +39,7 @@ Example:
 | fullscreen | Boolean | false | Distributes the slider to take all screen (coming in next release) |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
 | showPagination | Boolean | false | Shows a list of links representing each image (coming in next release) |
-| paginationContent | String | index | The item that will display the link to the image (coming in next release) |
 | showControls | Boolean | false | On mouse over display a control panel (coming in next release) |
-| showCaption | Boolean | false | Shows a caption in each defined image (coming in next release) |
 | width | String | 100% | Defines the slider width |
 | height | String | auto | Defines the slider height, if auto then will resize to have 16:9 ratio |
 
@@ -109,4 +109,4 @@ This are the component properties that you can access programatically.
 |--------|------------|-------------|
 | play | index | Will start displaying the images by the interval specified in config. The index is the image number to start with, and can also be 'previous' and 'next'|
 | stop | | Stops playing images and remains in the current |
-| showImage | index, transition | Displays the image specified by index and using the specified transition. If no index specified will display next and if no transition specified will use the next defined in transitions |
+| showImage | index, transition | Displays the image specified by image index (or 'next' or 'previous') and using the specified transition. If no index specified will display next and if no transition specified will use the next defined in transitions |
