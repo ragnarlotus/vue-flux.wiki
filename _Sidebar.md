@@ -2,6 +2,8 @@
 
 [Installation & Usage](https://github.com/deulos/vue-flux/wiki/Installation-and-Usage)
 
+[Templating](https://github.com/deulos/vue-flux/wiki/Templating)
+
 Components:
 * [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux)
 * [FluxImage](https://github.com/deulos/vue-flux/wiki/FluxImage)
