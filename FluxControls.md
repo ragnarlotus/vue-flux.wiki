@@ -4,6 +4,8 @@ It is a default component to diplay controls with buttons to display previous, n
 
 ## Component
 
+It will display the buttons when no transition is active and mouse over. Will not be displayed in touchable screens.
+
 The component can have the following attributes.
 
 | Attribute | Type | Required | Description |
