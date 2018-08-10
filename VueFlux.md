@@ -8,6 +8,8 @@ The slider preloads all images to make transitions smooth, so depending on size 
 
 The component is build as a container, having a mask that renders and display the images. The mask contains the transition component and two FluxImages that are used to be shown before and after transitions.
 
+In touchable screens you can slide right and left to show previous or next image. Will also display index if defined sliding up.
+
 The component has the following attributes.
 
 | Attribute | Type | Required | Description |
