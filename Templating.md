@@ -1,24 +1,26 @@
 ## Pagination
 
-To customize the appearance of the pagination you can do it like this:
+To use custom pagination you can do it using pagination slot like this:
 
 ``` html
-<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions" ref="slider">
-   <template slot-scope="paginationItem" slot="paginationItem">{{ paginationItem.index }}</template>
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
+   <component slot="pagination" :slider="$refs.slider"></component>
+</vue-flux>
+```
+## Controls
+
+To use custom controls you can do it like this:
+``` html
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
+   <component slot="controls" :slider="$refs.slider"></component>
 </vue-flux>
 ```
 
-This will change only the appearance, the link and title taken from caption is managed by the slider automatically
+## Index
 
-## Controls
-
-To customize the appearance of the controls you can do it like this:
+To use custom index you can do it like this:
 ``` html
-<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions" ref="slider">
-   <template slot="controls">
-      <span @click="slider.showImage('previous')">PREVIOUS</span>
-      <span @click="slider.toggleAutoplay()">TOGGLE</span>
-      <span @click="slider.showImage('next')">NEXT</span>
-   </template>
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
+   <component slot="index" :slider="$refs.slider"></component>
 </vue-flux>
 ```
