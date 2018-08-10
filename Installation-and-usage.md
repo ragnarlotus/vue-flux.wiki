@@ -24,7 +24,6 @@ In your code just add the component in HTML and javascript section.
 
 ``` javascript
 import { VueFlux, Transitions } from 'vue-flux';
-import 'vue-flux/dist/vue-flux.css';
 
 export default {
    components: {
