@@ -3,6 +3,7 @@ VueFlux comes with nice 16 transitions.
 | Name | Component | Description |
 |------|-----------|-------------|
 | Fade | transitionFade | Fades from one image to next |
+| Kenburn | transitionKenburn | Fades, zoom and moves current image to next |
 | Swipe | transitionSwipe | Swipes the image to display next like uncovered with a curtain |
 | Slide 2D | transitionSlide2d | Slides the image horizontally revealing the next |
 | Slide 3D | transitionSlide3d | Turns the image to a side like if place in a cube |
