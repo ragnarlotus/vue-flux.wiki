@@ -84,14 +84,20 @@ This are the component properties that you can access programatically.
 |------|------|-------------|
 | config | Object | Set of slider options |
 | size | Object | Size in pixels having width and height |
+| loaded | Boolean | Determines if the images have been loaded and slider is initialized |
 | transition | Object | Manages current and last transition |
 | imagesLoaded | Number | Number of images loaded |
 | preloadCompleted | Boolean | Indicates when all the images have been preloaded |
 | properties | Array | Array of objects that have the images properties |
+| controls | Component | The controls component |
+| index | Component | The index component |
+| pagination | Component | The pagination component |
+| controls | Component | The controls component |
 | mask | HTML | References the slider mask container where the images are displayed |
 | sizePx | Object | An object having width and height in pixels with the 'px' unit |
 | currentImage | FluxImage | Image component being displayed currently |
 | nextImage | FluxImage | Image component that will be displayed next |
+| currentCaption | String | The caption of current image |
 | nextTransition | String | Name of the next transition |
 | direction | String | By default is 'right' and is 'left' when last image reached |
 
