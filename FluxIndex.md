@@ -2,11 +2,15 @@
 
 It is a default component to diplay an index of all images so it is a good resource when the slider contains many images.
 
+The slot can be overwritten with custom index.
+
 ## Component
 
 It will display a button when no transition is active and mouse over. Will not be displayed in touchable screens but will appear dragging up inside the slider.
 
-The index will auto hide after choosing an image.
+The index will auto hide after choosing an image with default styles.
+
+The current image will have class current.
 
 The component can have the following attributes.
 
