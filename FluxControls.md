@@ -2,6 +2,8 @@
 
 It is a default component to diplay controls with buttons to display previous, next, play and pause.
 
+The slot can be overwritten with custom controls.
+
 ## Component
 
 It will display the buttons when no transition is active and mouse over. Will not be displayed in touchable screens.
