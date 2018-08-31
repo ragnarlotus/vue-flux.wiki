@@ -40,8 +40,6 @@ Example:
 | autoplay | Boolean | false | Autoplay images when loaded |
 | fullscreen | Boolean | false | Distributes the slider to take all screen (coming in next release) |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
-| showPagination | Boolean | false | Shows a list of links representing each image (coming in next release) |
-| showControls | Boolean | false | On mouse over display a control panel (coming in next release) |
 | width | String | 100% | Defines the slider width |
 | height | String | auto | Defines the slider height, if auto then will resize to have 16:9 ratio |
 
@@ -51,7 +49,7 @@ This is an object that will own the transitions to be used between images. The o
 
 The transitions will be run in the order defined and then will begin again from the first.
 
-The transitions have a direction being 'right' by default and using 'left' when last image reached so a different transitions can be run depending on direction.
+The transitions have a direction being 'right' by default and using 'left' when next image is previous so different transitions can be run depending on direction.
 
 Slider will ignore any interaction while a transition is running.
 
@@ -87,17 +85,18 @@ This are the component properties that you can access programatically.
 | loaded | Boolean | Determines if the images have been loaded and slider is initialized |
 | transition | Object | Manages current and last transition |
 | imagesLoaded | Number | Number of images loaded |
-| preloadCompleted | Boolean | Indicates when all the images have been preloaded |
+| loaded | Boolean | Indicates when all the images have been preloaded |
 | properties | Array | Array of objects that have the images properties |
+| touchable | Boolean | Returns if the screen is touchable |
+| caption | Component | The caption component |
 | controls | Component | The controls component |
 | index | Component | The index component |
 | pagination | Component | The pagination component |
-| controls | Component | The controls component |
 | mask | HTML | References the slider mask container where the images are displayed |
 | sizePx | Object | An object having width and height in pixels with the 'px' unit |
+| loadPct | Number | Porcentage of images already loaded |
 | currentImage | FluxImage | Image component being displayed currently |
 | nextImage | FluxImage | Image component that will be displayed next |
-| currentCaption | String | The caption of current image |
 | nextTransition | String | Name of the next transition |
 | direction | String | By default is 'right' and is 'left' when last image reached |
 
@@ -115,6 +114,11 @@ This are the component properties that you can access programatically.
 
 | Method | Parameters | Description |
 |--------|------------|-------------|
+| setOptions | options | Object with options to be set |
+| setTransitions | transitions | Object with transitions to be set |
+| resize |  | Call to recalculate the sizes of the slider |
 | play | index | Will start displaying the images by the interval specified in config. The index is the image number to start with, and can also be 'previous' and 'next'|
 | stop | | Stops playing images and remains in the current |
+| toggleAutoplay |  | Toggles auto play |
+| getIndex | index | Will return the position in the array given a number or a string |
 | showImage | index, transition | Displays the image specified by image index (or 'next' or 'previous') and using the specified transition. If no index specified will display next and if no transition specified will use the next defined in transitions |
