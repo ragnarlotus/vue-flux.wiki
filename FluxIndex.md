@@ -2,7 +2,9 @@
 
 It is a default component to diplay an index of all images so it is a good resource when the slider contains many images.
 
-The slot can be overwritten with custom index.
+You can place it inside the vue-flux component or outside and give it any style you want, meaning horizontal, vertical, with arrows, with scroll, etc. The default style is only applied if located inside and can be easily overwritten.
+
+The slot can be used with custom index component.
 
 ## Component
 
@@ -11,6 +13,8 @@ It will display a button when no transition is active and mouse over. Will not b
 The index will auto hide after choosing an image with default styles.
 
 The current image will have class current.
+
+Placing the mouse over will display de caption if defined.
 
 The component can have the following attributes.
 
