@@ -7,6 +7,7 @@
 Components:
 * [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux)
 * [FluxParallax](https://github.com/deulos/vue-flux/wiki/FluxParallax)
+* [FluxCaption](https://github.com/deulos/vue-flux/wiki/FluxCaption)
 * [FluxControls](https://github.com/deulos/vue-flux/wiki/FluxControls)
 * [FluxIndex](https://github.com/deulos/vue-flux/wiki/FluxIndex)
 * [FluxPagination](https://github.com/deulos/vue-flux/wiki/FluxPagination)
@@ -15,7 +16,6 @@ Components:
 * [FluxCube](https://github.com/deulos/vue-flux/wiki/FluxCube)
 * [FluxGrid](https://github.com/deulos/vue-flux/wiki/FluxGrid)
 * [FluxVortex](https://github.com/deulos/vue-flux/wiki/FluxVortex)
-* [FluxParallax](https://github.com/deulos/vue-flux/wiki/FluxParallax)
 * [FluxThumb](https://github.com/deulos/vue-flux/wiki/FluxThumb)
 
 Transitions:
