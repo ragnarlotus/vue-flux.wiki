@@ -14,7 +14,7 @@ The component can have the following attributes.
 | holder | Object | false | Represents the object that should be watched for scrolling. By default is window |
 | type | String | false | Depending on the type the effect will differ. Values can be relative, static and fixed, by default the type is relative |
 | height | String | false | The height the image should have in pixels, by default is auto which means that will auto detect size by content or defined by CSS |
-| offset | Number, String | 60% | Is the amount of image that will be displayed. If set in percentage the amount of pixels will be calculated in reference of height |
+| offset | String | 60% | Is the amount of image that will be displayed. If set in percentage the amount of pixels will be calculated in reference of height |
 
 Example:
 ``` html
