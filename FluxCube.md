@@ -31,7 +31,7 @@ Example:
 | transform | css | Object with the style to be applied rendering, used to perform the transitions |
 | turn | direction, to | Turns the cube to specified direction (top, back, bottom, left, right) with to side (left or right) |
 | turnTop | | Turns the cube to top |
-| turnBack | direction | Turns the cube to back to side by left or right |
+| turnBack | to | Turns the cube back side, to left or to right |
 | turnBottom | | Turns the cube to bottom |
 | turnLeft | | Turns the cube to left |
 | turnRight | | Turns the cube to right |
