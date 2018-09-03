@@ -98,7 +98,7 @@ This are the component properties that you can access programatically.
 | currentImage | FluxImage | Image component being displayed currently |
 | nextImage | FluxImage | Image component that will be displayed next |
 | nextTransition | String | Name of the next transition |
-| direction | String | By default is 'right' and is 'left' when last image reached |
+| direction | String | By default is 'right', and 'left' when next image is before the current |
 
 ## References
 
