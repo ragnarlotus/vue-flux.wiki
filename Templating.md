@@ -3,7 +3,7 @@ To use custom spinner you can do it using spinner slot like this:
 
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-   <component slot="spinner" :slider="$refs.slider"></component>
+   <component slot="spinner"></component>
 </vue-flux>
 ```
 
