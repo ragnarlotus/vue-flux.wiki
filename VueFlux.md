@@ -16,6 +16,7 @@ The component has the following attributes.
 |-----------|------|----------|-------------|
 | options | Object | false | An object containing the slider options |
 | transitions | Object | true | An object defined with the wanted transitions |
+| transitionOptions | Object | false | The options for each transition |
 | path | String | false | Base path of the images |
 | images | Array | false | An array with the images URL |
 | captions | Array | false | An array with captions to be displayed on each image |
@@ -38,7 +39,8 @@ Example:
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | autoplay | Boolean | false | Autoplay images when loaded |
-| fullscreen | Boolean | false | Distributes the slider to take all screen (coming in next release) |
+| fullscreen | Boolean | false | Allows the lisder to be displayed in full screen |
+| bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
 | width | String | 100% | Defines the slider width |
 | height | String | auto | Defines the slider height, if auto then will resize to have 16:9 ratio |
@@ -61,8 +63,27 @@ import { VueFlux, Transitions } from 'vue-flux';
 
 let fluxTransitions: {
    transitionFade: Transitions.transitionFade,
-   transitionTurn3d: Transitions.transitionTurn3d,
-   transitionBlocks2d2: Transitions.transitionBlocks2d2
+   transitionBook: Transitions.transitionBook,
+   transitionBlocks2: Transitions.transitionBlocks2
+}
+```
+
+## Transition options
+
+This is an object with the options that will overwrite the default of transitions.
+
+Example:
+``` javascript
+let transitionOptions: {
+   transitionFade: {
+      totalDuration: 500,
+      easing: 'ease'
+   },
+   transitionBlocks2d2: {
+      numRows: 5,
+      numCols: 5,
+      tileDelay: 150
+   }
 }
 ```
 
@@ -116,6 +137,7 @@ This are the component properties that you can access programatically.
 |--------|------------|-------------|
 | setOptions | options | Object with options to be set |
 | setTransitions | transitions | Object with transitions to be set |
+| setTransitionOptions | transitionOptions | Object with options per transition |
 | resize |  | Call to recalculate the sizes of the slider |
 | play | index | Will start displaying the images by the interval specified in config. The index is the image number to start with, and can also be 'previous' and 'next'|
 | stop | | Stops playing images and remains in the current |
