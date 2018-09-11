@@ -10,7 +10,7 @@ On mounted() method will run the transition.
 
 You can also set the destroyed() method to be run when transition ends.
 
-## Example 1 - Bars 2D
+## Example 1 - Wave
 
 ``` html
 <flux-grid :slider="slider" :num-rows="numRows" :num-cols="numCols" :index="index" ref="grid"></flux-grid>
@@ -20,6 +20,8 @@ You can also set the destroyed() method to be run when transition ends.
 import FluxGrid from 'vue-flux';
 
 export default {
+   name: 'transitionWaterfall',
+
    components: {
       FluxGrid
    },
@@ -28,15 +30,14 @@ export default {
       index: {},
       numRows: 1,
       numCols: 0,
-      tileDuration: 600,
+      tileDuration: 800,
       totalDuration: 0,
       easing: 'ease-in',
       tileDelay: 80,
    }),
 
    props: {
-      slider: Object,
-      direction: String
+      slider: Object
    },
 
    computed: {
@@ -46,11 +47,17 @@ export default {
    },
 
    created() {
+      let divider = this.slider.size.width / 10;
+
+      this.slider.setTransitionOptions(this, {
+         numCols: Math.floor(this.slider.size.width / divider)
+      });
+
+      this.totalDuration = this.tileDelay * this.numCols + this.tileDuration;
+
       this.index = {
          front: this.slider.currentImage.index
       };
-      this.numCols = Math.floor(this.slider.size.width / 70);
-      this.totalDuration = this.tileDelay * this.numCols + this.tileDuration;
    },
 
    mounted() {
@@ -107,8 +114,7 @@ export default {
    }),
 
    props: {
-      slider: Object,
-      direction: String
+      slider: Object
    },
 
    computed: {
@@ -118,6 +124,14 @@ export default {
    },
 
    created() {
+      let divider = this.slider.size.width / 8;
+
+      this.slider.setTransitionOptions(this, {
+         numCols: Math.floor(this.slider.size.width / divider)
+      });
+
+      this.totalDuration = this.tileDelay * this.numCols + this.tileDuration;
+
       this.index = {
          front: this.slider.currentImage.index,
          top: this.slider.nextImage.index,
@@ -125,9 +139,6 @@ export default {
          left: '#333',
          right: '#333'
       };
-
-      this.numCols = Math.floor(this.slider.size.width / 90);
-      this.totalDuration = this.tileDelay * this.numCols + this.tileDuration;
    },
 
    mounted() {
