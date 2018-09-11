@@ -139,6 +139,10 @@ This are the component properties that you can access programatically.
 | setTransitions | transitions | Object with transitions to be set |
 | setTransitionOptions | transitionOptions | Object with options per transition |
 | resize |  | Call to recalculate the sizes of the slider |
+| inFullscreen | | Returns if slider is currently in full screen |
+| requestFullscreen | | Sets the slider in full screen |
+| exitFullscreen | | Leaves the full screen mode |
+| toggleFullscreen | | Toggles full screen mode |
 | play | index | Will start displaying the images by the interval specified in config. The index is the image number to start with, and can also be 'previous' and 'next'|
 | stop | | Stops playing images and remains in the current |
 | toggleAutoplay |  | Toggles auto play |
