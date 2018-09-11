@@ -137,7 +137,6 @@ This are the component properties that you can access programatically.
 |--------|------------|-------------|
 | setOptions | options | Object with options to be set |
 | setTransitions | transitions | Object with transitions to be set |
-| setTransitionOptions | transitionOptions | Object with options per transition |
 | resize |  | Call to recalculate the sizes of the slider |
 | inFullscreen | | Returns if slider is currently in full screen |
 | requestFullscreen | | Sets the slider in full screen |
