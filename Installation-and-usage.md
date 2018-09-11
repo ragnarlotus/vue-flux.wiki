@@ -40,7 +40,7 @@ export default {
          'URL3'
       ],
       fluxTransitions: {
-         transitionTurn3d: Transitions.transitionTurn3d
+         transitionBook: Transitions.transitionBook
       }
    })
 }
