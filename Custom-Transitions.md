@@ -10,7 +10,7 @@ On mounted() method will run the transition.
 
 You can also set the destroyed() method to be run when transition ends.
 
-## Example 1 - Wave
+## Example 1 - Waterfall
 
 ``` html
 <flux-grid :slider="slider" :num-rows="numRows" :num-cols="numCols" :index="index" ref="grid"></flux-grid>
@@ -89,7 +89,7 @@ export default {
 };
 ```
 
-## Example 2 - Bars 3D
+## Example 2 - Wave
 
 ``` html
 <flux-grid :slider="slider" :num-rows="numRows" :num-cols="numCols" :index="index" ref="grid"></flux-grid>
