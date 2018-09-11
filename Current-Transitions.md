@@ -1,4 +1,4 @@
-VueFlux comes with nice 16 transitions.
+VueFlux comes with nice 20 transitions.
 
 | Name | Component | Description |
 |------|-----------|-------------|
