@@ -40,6 +40,7 @@ Example:
 |--------|------|---------|-------------|
 | autoplay | Boolean | false | Autoplay images when loaded |
 | fullscreen | Boolean | false | Allows the lisder to be displayed in full screen |
+| infinite | Boolean | true | The slider will start over when reaches the last image |
 | bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
 | width | String | 100% | Defines the slider width |
@@ -116,8 +117,6 @@ This are the component properties that you can access programatically.
 | mask | HTML | References the slider mask container where the images are displayed |
 | sizePx | Object | An object having width and height in pixels with the 'px' unit |
 | loadPct | Number | Porcentage of images already loaded |
-| currentImage | FluxImage | Image component being displayed currently |
-| nextImage | FluxImage | Image component that will be displayed next |
 | nextTransition | String | Name of the next transition |
 | direction | String | By default is 'right', and 'left' when next image is before the current |
 
@@ -135,8 +134,8 @@ This are the component properties that you can access programatically.
 
 | Method | Parameters | Description |
 |--------|------------|-------------|
-| setOptions | options | Object with options to be set |
-| setTransitions | transitions | Object with transitions to be set |
+| currentImage | | Image component being displayed currently |
+| nextImage | | Image component that will be displayed next |
 | resize |  | Call to recalculate the sizes of the slider |
 | inFullscreen | | Returns if slider is currently in full screen |
 | requestFullscreen | | Sets the slider in full screen |
