@@ -1,5 +1,7 @@
 [Home](https://github.com/deulos/vue-flux/wiki)
 
+[Changelog](https://github.com/deulos/vue-flux/wiki/Changelog)
+
 [Installation & Usage](https://github.com/deulos/vue-flux/wiki/Installation-and-Usage)
 
 [Templating](https://github.com/deulos/vue-flux/wiki/Templating)
