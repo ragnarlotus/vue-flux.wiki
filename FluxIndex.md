@@ -23,6 +23,18 @@ The component can have the following attributes.
 | slider | Object | true | The VueFlux component |
 
 Example:
+``` javascript
+import { FluxIndex } from 'vue-flux';
+
+export default {
+   ...
+   components: {
+      FluxIndex: () => import('vue-flux').then(() => FluxIndex)
+   }
+   ...
+}
+```
+
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
     <flux-index slot="index" :slider="$refs.slider"></flux-index>
