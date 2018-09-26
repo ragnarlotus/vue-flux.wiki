@@ -15,6 +15,18 @@ The component can have the following attributes.
 | slider | Object | true | The VueFlux component |
 
 Example:
+``` javascript
+import { FluxCaption } from 'vue-flux';
+
+export default {
+   ...
+   components: {
+      FluxCaption: () => import('vue-flux').then(() => FluxCaption)
+   }
+   ...
+}
+```
+
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions" ref="slider">
     <flux-caption slot="caption" :slider="$refs.slider"></flux-caption>
