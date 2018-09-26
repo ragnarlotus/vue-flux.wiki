@@ -1,5 +1,17 @@
-# 5.0.0
+# 5.0.2
+Due to an issue found about slider reference not being properly taken from flux components, the declaration of FluxCaption, FluxControls, FluxIndex and FluxPagination must be included async. You just have to do it this way:
 
+``` javascript
+   components: {
+      VueFlux,
+      FluxCaption: () => import('vue-flux').then(() => FluxCaption),
+      FluxControls: () => import('vue-flux').then(() => FluxControls),
+      FluxIndex: () => import('vue-flux').then(() => FluxIndex),
+      FluxPagination: () => import('vue-flux').then(() => FluxPagination)
+   },
+```
+
+# 5.0.0
 Because of the reactivity I had to do several changes due to virtual dom behaviour. Please test it well before updating to this version in production.
 
 New features:
