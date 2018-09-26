@@ -2,6 +2,9 @@
 Due to an issue found about slider reference not being properly taken from flux components, the declaration of FluxCaption, FluxControls, FluxIndex and FluxPagination must be included async. You just have to do it this way:
 
 ``` javascript
+   import { VueFlux, Transitions, FluxCaption, FluxControls, FluxIndex, FluxPagination } from 'vue-flux';
+
+   ...
    components: {
       VueFlux,
       FluxCaption: () => import('vue-flux').then(() => FluxCaption),
