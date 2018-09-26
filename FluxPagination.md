@@ -11,6 +11,18 @@ The component can have the following attributes.
 | slider | Object | true | The VueFlux component |
 
 Example:
+``` javascript
+import { FluxPagination } from 'vue-flux';
+
+export default {
+   ...
+   components: {
+      FluxPagination: () => import('vue-flux').then(() => FluxPagination)
+   }
+   ...
+}
+```
+
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
     <flux-pagination slot="pagination" :slider="$refs.slider"></flux-pagination>
