@@ -1,3 +1,8 @@
+# 5.0.3
+As I was not convinced about the async solution I reworked the flux components a bit so now they don't need to receive the slider as reference **if they are inside the vue-flux component** and they will run perfectly.
+
+If the components are placed out of vue-flux the slider will have to be referenced and add `v-if` condition that turns true when the component containing the slider is mounted. This way the slider will be passed as ref properly.
+
 # 5.0.2
 Due to an issue found about slider reference not being properly taken from flux components, the declaration of FluxCaption, FluxControls, FluxIndex and FluxPagination must be included async. You just have to do it this way:
 
