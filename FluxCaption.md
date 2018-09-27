@@ -12,25 +12,36 @@ The component can have the following attributes.
 
 | Attribute | Type | Required | Description |
 |-----------|------|----------|-------------|
-| slider | Object | true | The VueFlux component |
+| slider | Object | false | The VueFlux component |
 
 Example:
-``` javascript
-import { FluxCaption } from 'vue-flux';
-
-export default {
-   ...
-   components: {
-      FluxCaption: () => import('vue-flux').then(() => FluxCaption)
-   }
-   ...
-}
+``` html
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions">
+    <flux-caption slot="caption"></flux-caption>
+</vue-flux>
 ```
 
-``` html
-<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions" ref="slider">
-    <flux-caption slot="caption" :slider="$refs.slider"></flux-caption>
-</vue-flux>
+``` javascript
+import { VueFlux, FluxCaption, Transitions } from 'vue-flux';
+
+export default {
+   components: {
+      VueFlux,
+      Caption
+   },
+
+   data: () => ({
+      fluxOptions: {
+         autoplay: true
+      },
+      fluxImages: [
+         'URL1',
+         'URL2',
+         'URL3'
+      ],
+      fluxTransitions: Transitions
+   })
+}
 ```
 
 **Captions are passed to vue-flux component instead of this because they are used in multiple components and will be available even if this component is not used**
