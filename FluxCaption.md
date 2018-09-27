@@ -59,7 +59,7 @@ Example of caption **outside** vue-flux:
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions" ref="slider></vue-flux>
 
-<flux-caption v-if="mounted" slot="caption" :slider="$refs.slider"></flux-caption>
+<flux-caption v-if="mounted" :slider="$refs.slider"></flux-caption>
 ```
 
 ``` javascript
