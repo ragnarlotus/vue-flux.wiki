@@ -34,11 +34,7 @@ export default {
       fluxOptions: {
          autoplay: true
       },
-      fluxImages: [
-         'URL1',
-         'URL2',
-         'URL3'
-      ],
+      fluxImages: [ 'URL1', 'URL2', 'URL3' ],
       fluxTransitions: Transitions
    })
 }
@@ -70,11 +66,7 @@ export default {
       fluxOptions: {
          autoplay: true
       },
-      fluxImages: [
-         'URL1',
-         'URL2',
-         'URL3'
-      ],
+      fluxImages: [ 'URL1', 'URL2', 'URL3' ],
       fluxTransitions: Transitions
    }),
 
