@@ -40,7 +40,7 @@ Example:
 |--------|------|---------|-------------|
 | autoplay | Boolean | false | Autoplay images when loaded |
 | fullscreen | Boolean | false | Allows the lisder to be displayed in full screen |
-| infinite | Boolean | true | The slider will start over when reaches the last image |
+| infinite | Boolean | true | The slider will start over when reaches the last image, otherwise will stop |
 | bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
 | width | String | 100% | Defines the slider width |
