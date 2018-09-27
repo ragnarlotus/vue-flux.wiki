@@ -20,23 +20,74 @@ The component can have the following attributes.
 
 | Attribute | Type | Required | Description |
 |-----------|------|----------|-------------|
-| slider | Object | true | The VueFlux component |
+| slider | Object | false | The VueFlux component |
 
-Example:
+#### Example of index inside vue-flux
+``` html
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions">
+    <flux-index slot="index"></flux-index>
+</vue-flux>
+```
+
 ``` javascript
-import { FluxIndex } from 'vue-flux';
+import { VueFlux, FluxIndex, Transitions } from 'vue-flux';
 
 export default {
-   ...
    components: {
-      FluxIndex: () => import('vue-flux').then(() => FluxIndex)
-   }
-   ...
+      VueFlux,
+      FluxIndex
+   },
+
+   data: () => ({
+      fluxOptions: {
+         autoplay: true
+      },
+      fluxImages: [
+         'URL1',
+         'URL2',
+         'URL3'
+      ],
+      fluxTransitions: Transitions
+   })
 }
 ```
 
+#### Example of index outside vue-flux
 ``` html
-<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-    <flux-index slot="index" :slider="$refs.slider"></flux-index>
+<vue-flux
+   :options="fluxOptions"
+   :images="fluxImages"
+   :transitions="fluxTransitions"
+   ref="slider">
 </vue-flux>
+
+<flux-index v-if="mounted" :slider="$refs.slider"></flux-index>
+```
+
+``` javascript
+import { VueFlux, FluxIndex, Transitions } from 'vue-flux';
+
+export default {
+   components: {
+      VueFlux,
+      FluxIndex
+   },
+
+   data: () => ({
+      mounted: false,
+      fluxOptions: {
+         autoplay: true
+      },
+      fluxImages: [
+         'URL1',
+         'URL2',
+         'URL3'
+      ],
+      fluxTransitions: Transitions
+   }),
+
+   mounted() {
+      this.mounted = true;
+   }
+}
 ```
