@@ -13,18 +13,26 @@ To use custom spinner you can do it using spinner slot like this:
 To use custom caption you can do it using caption slot like this:
 
 ``` javascript
+import CustomCaption from 'CustomCaption.vue';
+
 export default {
-   ...
    components: {
-      CustomCaption: () => import('CustomCaption.vue')
+      CustomCaption
+   },
+
+   data: () => ({
+      mounted: false
+   }),
+
+   mounted() {
+      this.mounted = true;
    }
-   ...
 }
 ```
 
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-   <custom-caption slot="caption" :slider="$refs.slider"></custom-caption>
+   <custom-caption v-if="mounted" slot="caption" :slider="$refs.slider"></custom-caption>
 </vue-flux>
 ```
 
@@ -32,18 +40,26 @@ export default {
 To use custom pagination you can do it using pagination slot like this:
 
 ``` javascript
+import CustomPagination from 'CustomPagination.vue';
+
 export default {
-   ...
    components: {
-      CustomPagination: () => import('CustomPagination.vue')
+      CustomPagination
+   },
+
+   data: () => ({
+      mounted: false
+   }),
+
+   mounted() {
+      this.mounted = true;
    }
-   ...
 }
 ```
 
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-   <custom-pagination slot="pagination" :slider="$refs.slider"></custom-pagination>
+   <custom-pagination v-if="mounted" slot="pagination" :slider="$refs.slider"></custom-pagination>
 </vue-flux>
 ```
 
@@ -51,18 +67,26 @@ export default {
 To use custom controls you can do it like this:
 
 ``` javascript
+import CustomControls from 'CustomControls.vue';
+
 export default {
-   ...
    components: {
-      CustomControls: () => import('CustomControls.vue')
+      CustomControls
+   },
+
+   data: () => ({
+      mounted: false
+   }),
+
+   mounted() {
+      this.mounted = true;
    }
-   ...
 }
 ```
 
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-   <custom-controls slot="controls" :slider="$refs.slider"></custom-controls>
+   <custom-controls v-if="mounted" slot="controls" :slider="$refs.slider"></custom-controls>
 </vue-flux>
 ```
 
@@ -70,17 +94,25 @@ export default {
 To use custom index you can do it like this:
 
 ``` javascript
+import CustomIndex from 'CustomIndex.vue';
+
 export default {
-   ...
    components: {
-      CustomIndex: () => import('CustomIndex.vue')
+      CustomIndex
+   },
+
+   data: () => ({
+      mounted: false
+   }),
+
+   mounted() {
+      this.mounted = true;
    }
-   ...
 }
 ```
 
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
-   <custom-index slot="index" :slider="$refs.slider"></custom-index>
+   <custom-index v-if="mounted" slot="index" :slider="$refs.slider"></custom-index>
 </vue-flux>
 ```
