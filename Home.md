@@ -29,17 +29,19 @@ npm install --save vue-flux
    :images="fluxImages"
    :transitions="fluxTransitions"
    ref="slider">
+      <flux-pagination slot="pagination"></flux-pagination>
 </vue-flux>
 
 <button @click="$refs.slider.showImage('next')">NEXT</button>
 ```
 
 ``` javascript
-import { VueFlux, Transitions } from 'vue-flux';
+import { VueFlux, FluxPagination, Transitions } from 'vue-flux';
 
 export default {
    components: {
-      VueFlux
+      VueFlux,
+      FluxPagination
    },
 
    data: () => ({
@@ -81,7 +83,7 @@ Weight is just 97KB so is pretty light having only the essential CSS. It also do
 #### 3D transitions
 * Cube: turns the image to a side like if place in a cube.
 * Book: makes the effect of turning a page to display next image.
-* Fall: The image falls in front displaying next image.
+* Fall: the image falls in front displaying next image.
 * Wave: makes the image 3D and divides it in slices that turn vertically to display the next image.
 * Blinds 3D: divides the image in vertical bars that blinds 180 deg to form the next image.
 * Round 1: the image is splited in blocks that turn 180 deg horizontally to form next image.
@@ -103,6 +105,10 @@ If you find yourself running into issues during installation or running the slid
 ## Documentation
 
 You can view the full documentation at the project's [Wiki](https://github.com/deulos/vue-flux/wiki) with examples and detailed information.
+
+## Changelog
+
+Check the [Changelog](https://github.com/deulos/vue-flux/wiki/Changelog) for update info.
 
 ## Inspiration
 
