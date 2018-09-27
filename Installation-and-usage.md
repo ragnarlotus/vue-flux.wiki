@@ -12,12 +12,8 @@ In your code just add the component in HTML and javascript section.
 
 
 ``` html
-<vue-flux
-   :options="fluxOptions"
-   :images="fluxImages"
-   :transitions="fluxTransitions"
-   ref="slider">
-      <flux-pagination slot="pagination"></flux-pagination>
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" ref="slider">
+   <flux-pagination slot="pagination"></flux-pagination>
 </vue-flux>
 
 <button @click="$refs.slider.showImage('next')">NEXT</button>
