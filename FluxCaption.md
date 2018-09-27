@@ -25,7 +25,7 @@ This are the component properties that you can access programatically.
 | captions | Array | Array of strings for image captions |
 | caption | String | Returns the current image caption or empty string |
 
-Example of caption **inside** vue-flux:
+#### Example of caption inside vue-flux
 ``` html
 <vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions">
     <flux-caption slot="caption"></flux-caption>
@@ -55,7 +55,7 @@ export default {
 }
 ```
 
-Example of caption **outside** vue-flux:
+#### Example of caption outside vue-flux
 ``` html
 <vue-flux
    :options="fluxOptions"
