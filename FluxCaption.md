@@ -27,7 +27,7 @@ This are the component properties that you can access programatically.
 
 #### Example of caption inside vue-flux
 ``` html
-<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions" :captions="fluxCaptions">
+<vue-flux :options="fluxOptions" :images="fluxImages" :transitions="fluxTransitions">
     <flux-caption slot="caption"></flux-caption>
 </vue-flux>
 ```
@@ -61,7 +61,6 @@ export default {
    :options="fluxOptions"
    :images="fluxImages"
    :transitions="fluxTransitions"
-   :captions="fluxCaptions"
    ref="slider">
 </vue-flux>
 
