@@ -39,7 +39,8 @@ Example:
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | autoplay | Boolean | false | Autoplay images when loaded |
-| fullscreen | Boolean | false | Allows the lisder to be displayed in full screen |
+| fullscreen | Boolean | false | Allows the slider to be displayed in full screen |
+| enableGestures | Boolean | false | Define if in touchable screens should show control and index icons or use gestures |
 | infinite | Boolean | true | The slider will start over when reaches the last image, otherwise will stop |
 | bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
