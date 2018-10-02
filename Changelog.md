@@ -1,3 +1,7 @@
+## 5.1.0
+Added an option to enable gestures (disabled by default)
+Icons are now resized depending on the screen
+
 ## 5.0.3
 As I was not convinced about the async solution I reworked the flux components a bit so now they don't need to receive the slider as reference **if they are inside the vue-flux component** and they will run perfectly.
 
