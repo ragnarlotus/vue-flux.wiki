@@ -45,7 +45,17 @@ Example:
 | bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
 | width | String | 100% | Defines the slider width |
-| height | String | auto | Defines the slider height, if auto then will resize to have 16:9 ratio |
+| height | String | auto | Defines the slider height |
+
+## Size
+
+The slider size is defined the following way.
+
+If width and height are passed in options, that size will prevail over all.
+
+By default the width will be the parents width and height will be auto.
+
+If the height is auto, it will check if the slider has a defined CSS with height, if not will check the parent, otherwise will calculate the height using the width as per 16:9 ratio.
 
 ## Transitions
 
