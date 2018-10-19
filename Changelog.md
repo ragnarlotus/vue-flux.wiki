@@ -1,3 +1,7 @@
+## 5.1.3
+Updated height calculation when set to auto
+Mor info can be found in [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux) under **Size** section
+
 ## 5.1.0
 Added an option to enable gestures (disabled by default)
 Icons are now resized depending on the screen
