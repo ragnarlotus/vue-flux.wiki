@@ -107,6 +107,8 @@ Is the base path of the images. For example if all the images are located in /im
 
 The array containing the image URLs to be displayed.
 
+If an image can not be loaded will be omitted displaying a console warning message.
+
 ## Properties
 
 This are the component properties that you can access programatically.
