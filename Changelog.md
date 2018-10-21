@@ -1,3 +1,6 @@
+## 5.1.4
+Now when an image could not be loaded the slider will omit it displaying a console warning.
+
 ## 5.1.3
 Updated height calculation when set to auto.
 
