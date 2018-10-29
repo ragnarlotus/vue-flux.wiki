@@ -1,3 +1,6 @@
+## 5.1.5
+Fixed error displayed in console when destroying the component.
+
 ## 5.1.4
 Now when an image could not be loaded the slider will omit it displaying a console warning.
 
