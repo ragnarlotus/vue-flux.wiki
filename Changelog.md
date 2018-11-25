@@ -1,3 +1,12 @@
+## 5.1.7
+Thumbs are now "mediaqueried" so their size will depend on screen size.
+Fixed blocks2 transition when reverse direction.
+Improved UX by changing mouseover to mousemove and adding the same behavior on tap with a timer.
+Added `autohideTime` option, check VueFlux component for more info.
+
+## 5.1.6
+Fixed full screen option
+
 ## 5.1.5
 Fixed error displayed in console when destroying the component.
 
