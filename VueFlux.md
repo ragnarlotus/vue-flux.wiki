@@ -44,7 +44,7 @@ Example:
 | infinite | Boolean | true | The slider will start over when reaches the last image, otherwise will stop |
 | bindKeys | Boolean | false | Binds the arrow keys to show next or previous |
 | delay | Integer | 5000 | The time in ms that an image will be displayed before changing to next |
-| autohideTime | Integer | 3000 | The time in ms that the controls and index button will stay until disappear. If set to 0 they will never disappear |
+| autohideTime | Integer | 1500 | The time in ms that the controls and index button will stay until disappear. If set to 0 they will never disappear |
 | width | String | 100% | Defines the slider width |
 | height | String | auto | Defines the slider height |
 
