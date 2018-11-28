@@ -1,3 +1,7 @@
+## 5.1.8
+Fixed touch issue not working in Iphone Safari and RaspBerry Pi touch screen.
+Reduced autohideTime to 1500 by default.
+
 ## 5.1.7
 Thumbs are now "mediaqueried" so their size will depend on screen size.
 Fixed blocks2 transition when reverse direction.
