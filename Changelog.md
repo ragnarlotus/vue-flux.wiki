@@ -1,11 +1,11 @@
 ## 5.1.8
-Fixed touch issue not working in Iphone Safari and RaspBerry Pi touch screen.
+Fixed touch issue not working in Iphone Safari and RaspBerry Pi touch screen.  
 Reduced autohideTime to 1500 by default.
 
 ## 5.1.7
-Thumbs are now "mediaqueried" so their size will depend on screen size.
-Fixed blocks2 transition when reverse direction.
-Improved UX by changing mouseover to mousemove and adding the same behavior on tap with a timer.
+Thumbs are now "mediaqueried" so their size will depend on screen size.  
+Fixed blocks2 transition when reverse direction.  
+Improved UX by changing mouseover to mousemove and adding the same behavior on tap with a timer.  
 Added `autohideTime` option, check VueFlux component for more info.
 
 ## 5.1.6
@@ -18,13 +18,11 @@ Fixed error displayed in console when destroying the component.
 Now when an image could not be loaded the slider will omit it displaying a console warning.
 
 ## 5.1.3
-Updated height calculation when set to auto.
-
+Updated height calculation when set to auto.  
 More info can be found in [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux) under **Size** section.
 
 ## 5.1.0
-Added an option to enable gestures (disabled by default).
-
+Added an option to enable gestures (disabled by default).  
 Icons are now resized depending on the screen.
 
 ## 5.0.3
@@ -51,8 +49,7 @@ Due to an issue found about slider reference not being properly taken from flux 
 ## 5.0.0
 Because of the reactivity I had to do several changes due to virtual dom behaviour. Please test it well before updating to this version in production.
 
-New features:
-
+New features:  
 * The attributes passed to vue-flux component options, images and transitions are now reactive.
 * The computed properties currentImage and nextImage are now methods.
 * Added infinite option to tell the slider to start over when reaches last image.
