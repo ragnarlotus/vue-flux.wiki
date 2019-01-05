@@ -1,3 +1,6 @@
+## 5.1.9
+Fixed options property reactivity.
+
 ## 5.1.8
 Fixed touch issue not working in Iphone Safari and RaspBerry Pi touch screen.  
 Reduced autohideTime to 1500 by default.
