@@ -6,7 +6,7 @@
 
 [Templating](https://github.com/deulos/vue-flux/wiki/Templating)
 
-[SSR with Nuxt](https://github.com/deulos/vue-flux/wiki/Ssr)
+[SSR with Nuxt](https://github.com/deulos/vue-flux/wiki/SSR-with-Nuxt)
 
 Components:
 * [VueFlux](https://github.com/deulos/vue-flux/wiki/VueFlux)
