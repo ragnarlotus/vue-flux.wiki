@@ -1,6 +1,3 @@
-## 6.0.0 (in progress)
-[] 
-
 ## 5.1.9
 Fixed options property reactivity.
 
