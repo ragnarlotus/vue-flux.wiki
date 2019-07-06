@@ -20,7 +20,7 @@ You can view a [demo here](https://deulos.github.io/vue-flux/).
 ## Quickstart
 
 ``` bash
-npm install --save vue-flux
+npm install --save vue-flux@stable-5
 ```
 
 ``` html
