@@ -3,7 +3,7 @@
 Installation is very simple, just use npm like this:
 
 ``` bash
-npm install --save vue-flux
+npm install --save vue-flux@stable-5
 ```
 
 ## Usage
